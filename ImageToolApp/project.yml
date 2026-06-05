@@ -1,0 +1,29 @@
+name: ImageToolApp
+targets:
+  ImageToolApp:
+    type: application
+    platform: iOS
+    deploymentTarget: "15.0"
+    sources:
+      - ImageToolApp
+    settings:
+      base:
+        INFOPLIST_FILE: ImageToolApp/Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: com.yourcompany.imagetool
+        PRODUCT_NAME: ImageToolApp
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
+    info:
+      path: ImageToolApp/Info.plist
+      properties:
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        NSPhotoLibraryUsageDescription: "需要访问相册来选择和保存图片"
+        NSPhotoLibraryAddUsageDescription: "需要访问相册来保存处理后的图片"
